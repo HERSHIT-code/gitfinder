@@ -1,0 +1,28 @@
+@import url(./fonts.scss);
+
+:root {
+    --font-family: "OpenSans", sans-serif;
+
+}
+.container{
+    max-width: 585px;
+    width: 100%;
+    margin: 0 auto;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+    outline: none;
+    border: none;
+    text-decoration: none;
+    
+}
+.active{
+    background: white;
+    
+}
+body{
+    background: #EFEFF2;
+}

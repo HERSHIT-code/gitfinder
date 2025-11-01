@@ -1,0 +1,48 @@
+.reposes{
+    border-radius: 4px;
+padding: 10px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+max-width: 585px;
+width: 100%;
+background: #fff;
+    &__text_box{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+    }
+    &__title{
+        font-family: var(--font-family);
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 120%;
+            color: #000;
+    }
+    &__stars{
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 120%;
+        color: #000;
+    }
+    &__date{
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 120%;
+        color: #000;
+    }
+    &__button{
+        border-radius: 6px;
+        background: #3f3f3f;
+        font-family: var(--font-family);
+        font-weight: 300;
+        font-size: 14px;
+        line-height: 120%;
+        color: #fff;
+        padding: 9px 15px;
+        cursor: pointer;
+    }
+}

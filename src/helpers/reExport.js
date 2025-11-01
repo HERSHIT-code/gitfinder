@@ -1,0 +1,1 @@
+export {default as logoDefault} from '/public/imgs/max.jpg'

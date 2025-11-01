@@ -1,0 +1,17 @@
+@import url('../../styles/main.scss');
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px 30px;
+    background: #FFFFFF;
+    &__logo{
+        font-family: var(--font-family);
+font-weight: 700;
+font-size: 25px;
+line-height: 120%;
+text-transform: uppercase;
+color: #3f3f3f;
+    }
+}
